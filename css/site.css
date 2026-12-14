@@ -512,18 +512,23 @@ h1, h2, h3, h4, p { margin: 0; }
 
 .hero-copy .eyebrow { margin-bottom: 28px; }
 
-.hero-title { margin-bottom: 26px; }
+/* Fruits Tapas badge in place of the text headline */
+.hero-brandmark {
+	width: clamp(260px, 34vw, 440px);
+	margin: -6px 0 30px -6px;
+}
 
-.hero-title .mask { display: block; }
+.hero-brandmark img {
+	width: 100%;
+	height: auto;
+	filter: drop-shadow(0 24px 30px rgba(22, 37, 26, 0.22));
+}
 
-.hero-sub {
-	font-family: var(--font-display);
-	font-style: italic;
-	font-weight: 300;
-	font-size: clamp(1.6rem, 3vw, 2.4rem);
-	line-height: 1.15;
-	color: var(--amber);
-	margin-bottom: 18px;
+.js .hero-brandmark { animation: brandmarkIn 1.5s var(--ease-out) 1s both; }
+
+@keyframes brandmarkIn {
+	from { opacity: 0; transform: translateY(26px) scale(0.92) rotate(-3deg); filter: blur(10px); }
+	to { opacity: 1; transform: none; filter: none; }
 }
 
 .hero-copy .lead { max-width: 30ch; margin-bottom: 40px; }
@@ -1680,16 +1685,15 @@ h1, h2, h3, h4, p { margin: 0; }
 	border-bottom: 1px solid rgba(255, 253, 248, 0.12);
 }
 
-.footer-display {
-	font-family: var(--font-display);
-	font-weight: 300;
-	font-size: clamp(3.2rem, 9vw, 8rem);
-	line-height: 0.9;
-	letter-spacing: -0.035em;
-	color: var(--paper);
+.footer-brandmark {
+	width: clamp(220px, 26vw, 340px);
 }
 
-.footer-display em { font-style: italic; color: var(--gold-soft); }
+.footer-brandmark img {
+	width: 100%;
+	height: auto;
+	filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.45));
+}
 
 .footer-grid {
 	display: grid;

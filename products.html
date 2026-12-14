@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html dir="ltr" lang="en-US">
+<html dir="ltr" lang="en">
+
 <head>
 
 	<!-- Google Analytics -->
@@ -8,688 +9,403 @@
 		window.dataLayer = window.dataLayer || [];
 		function gtag(){dataLayer.push(arguments);}
 		gtag('js', new Date());
-	  
+
 		gtag('config', 'G-ZB4ZW55L9F');
 	</script>
 	<!-- End Google Analytics -->
 
-	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-	<meta name="author" content="" />
-	<link rel="icon" type="image/png" href="images/logo/3adurian-logo.png">
-	<link rel="shortcut icon" type="image/png" href="images/logo/3adurian-logo.png">
-
-	<!-- Stylesheets
-	============================================= -->
-	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" type="text/css" />
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" type="text/css" />
-	<link rel="stylesheet" href="css/bootstrap.css" type="text/css" />
-	<link rel="stylesheet" href="style.css" type="text/css" />
-	<link rel="stylesheet" href="css/dark.css" type="text/css" />
-
-	<link rel="stylesheet" href="css/font-icons.css" type="text/css" />
-	<link rel="stylesheet" href="css/animate.css" type="text/css" />
-	<link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
-
-	<link rel="stylesheet" href="css/custom.css" type="text/css" />
+	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="theme-color" content="#1C4128" />
 
-	<!-- Specific Stylesheet -->
-	<link rel="stylesheet" href="css/colors.php?color=F4D03F" type="text/css" /> <!-- Theme Color -->
-	<link rel="stylesheet" href="css/fonts.css" type="text/css" /> <!-- Theme Font -->
-	<!-- / -->
-
-	<!-- Document Title
-	============================================= -->
 	<title>Products | 3Adurian - Premium Fusion Desserts</title>
 	<meta name="description" content="Explore 3Adurian's premium Malaysian fusion desserts, featuring durian, pandan coconut, and tropical fruit creations." />
 	<link rel="canonical" href="https://3adurian.com/products" />
-	<!-- Global Font: Lexend -->
-	<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/png" href="images/brand/3adurian-logo.png">
 
-	<style>
-		
-		/* Floating Contact Bubbles */
-		.floating-contacts {
-			position: fixed;
-			bottom: 20px;
-			right: 20px;
-			z-index: 9999;
-			display: flex;
-			flex-direction: column;
-			gap: 15px;
-		}
-		
-		.contact-bubble {
-			width: 60px;
-			height: 60px;
-			border-radius: 50%;
-			display: flex;
-			align-items: center;
-			justify-content: center;
-			text-decoration: none;
-			box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-			transition: all 0.3s ease;
-			cursor: pointer;
-		}
-		
-		.contact-bubble:hover {
-			transform: translateY(-3px);
-			box-shadow: 0 6px 20px rgba(0,0,0,0.25);
-			text-decoration: none;
-		}
-		
-		.whatsapp-bubble {
-			background: linear-gradient(135deg, #25D366, #128C7E);
-		}
-		
-		.wechat-bubble {
-			background: linear-gradient(135deg, #7BB32E, #5A9F1C);
-		}
-		
-		.contact-bubble i {
-			font-size: 28px;
-			color: white;
-			position: relative;
-			z-index: 2;
-		}
-		
-		.contact-bubble:hover i {
-			color: white;
-		}
-		
-		/* Smooth hover animation only */
-		.contact-bubble {
-			position: relative;
-			overflow: hidden;
-		}
-		
-		.contact-bubble::before {
-			content: '';
-			position: absolute;
-			top: 0;
-			left: 0;
-			right: 0;
-			bottom: 0;
-			border-radius: 50%;
-			opacity: 0;
-			transition: opacity 0.3s ease;
-			z-index: 1;
-		}
-		
-		.whatsapp-bubble::before {
-			background: rgba(37, 211, 102, 0.2);
-		}
-		
-		.wechat-bubble::before {
-			background: rgba(123, 179, 46, 0.2);
-		}
-		
-		.contact-bubble:hover::before {
-			opacity: 1;
-		}
-		
-		/* Tooltip */
-		.contact-bubble .tooltip {
-			position: absolute;
-			right: 70px;
-			top: 50%;
-			transform: translateY(-50%);
-			background: rgba(0,0,0,0.8);
-			color: white;
-			padding: 8px 12px;
-			border-radius: 6px;
-			font-size: 14px;
-			white-space: nowrap;
-			opacity: 0;
-			visibility: hidden;
-			transition: all 0.3s ease;
-			font-family: var(--font-montserrat), sans-serif;
-		}
-		
-		.contact-bubble .tooltip::after {
-			content: '';
-			position: absolute;
-			left: 100%;
-			top: 50%;
-			transform: translateY(-50%);
-			border: 6px solid transparent;
-			border-left-color: rgba(0,0,0,0.8);
-		}
-		
-		.contact-bubble:hover .tooltip {
-			opacity: 1;
-			visibility: visible;
-		}
-		
-		@media (max-width: 768px) {
-			.floating-contacts {
-				bottom: 15px;
-				right: 15px;
-				gap: 12px;
-			}
-			
-			.contact-bubble {
-				width: 50px;
-				height: 50px;
-			}
-			
-			.contact-bubble i {
-				font-size: 24px;
-			}
-			
-			.contact-bubble .tooltip {
-				display: none;
-			}
-		}
-		
-		/* Language Switcher */
-		.language-switcher {
-			position: relative;
-			display: inline-block;
-		}
-		
-		.language-button {
-			background: none;
-			border: 2px solid #F4D03F;
-			color: #F4D03F;
-			padding: 8px 15px;
-			border-radius: 25px;
-			cursor: pointer;
-			font-family: var(--font-montserrat), sans-serif;
-			font-weight: 600;
-			font-size: 14px;
-			transition: all 0.3s ease;
-			display: flex;
-			align-items: center;
-			gap: 5px;
-		}
-		
-		.language-button:hover {
-			background: #F4D03F;
-			color: #333;
-		}
-		
-		.language-dropdown {
-			position: absolute;
-			top: 100%;
-			right: 0;
-			background: white;
-			border: 2px solid #F4D03F;
-			border-radius: 10px;
-			box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-			min-width: 150px;
-			opacity: 0;
-			visibility: hidden;
-			transform: translateY(-10px);
-			transition: all 0.3s ease;
-			z-index: 1000;
-		}
-		
-		.language-switcher.active .language-dropdown {
-			opacity: 1;
-			visibility: visible;
-			transform: translateY(0);
-		}
-		
-		.language-option {
-			padding: 12px 15px;
-			cursor: pointer;
-			transition: all 0.3s ease;
-			font-family: var(--font-montserrat), sans-serif;
-			font-weight: 500;
-			color: #333;
-			border-bottom: 1px solid #f0f0f0;
-			display: flex;
-			align-items: center;
-			gap: 8px;
-		}
-		
-		.language-option:last-child {
-			border-bottom: none;
-		}
-		
-		.language-option:hover {
-			background: #F4D03F;
-			color: #333;
-		}
-		
-		.language-option.active {
-			background: #F4D03F;
-			color: #333;
-			font-weight: 600;
-		}
-		
-		@media (max-width: 768px) {
-			.language-switcher {
-				margin-right: 10px;
-			}
-			
-			.language-button {
-				padding: 6px 12px;
-				font-size: 12px;
-			}
-			
-			#logo {
-				font-size: 1rem !important;
-			}
-		}
-		
-		/* Product Image Styles */
-		.card-img-top {
-			transition: transform 0.3s ease;
-		}
-		
-		.card:hover .card-img-top {
-			transform: scale(1.05);
-		}
-		
-		.product-thumb {
-			transition: transform 0.3s ease, box-shadow 0.3s ease;
-		}
-		
-		.product-thumb:hover {
-			transform: scale(1.05);
-			box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-		}
-		
-		.product-gallery {
-			margin-top: 15px;
-		}
+	<script>document.documentElement.classList.add('js');</script>
 
-		/* Product text & price alignment */
-		.product-title {
-			display: block;
-			min-height: 2.4em; /* ensures 1–2 lines align across cards */
-			line-height: 1.2;
-		}
-		
-		/* Image Lightbox */
-		.image-lightbox {
-			display: none;
-			position: fixed;
-			top: 0;
-			left: 0;
-			width: 100%;
-			height: 100%;
-			background: rgba(0,0,0,0.9);
-			z-index: 10000;
-			align-items: center;
-			justify-content: center;
-			cursor: pointer;
-		}
-		
-		.image-lightbox.active {
-			display: flex;
-		}
-		
-		.image-lightbox img {
-			max-width: 90%;
-			max-height: 90%;
-			border-radius: 10px;
-			box-shadow: 0 10px 40px rgba(0,0,0,0.5);
-		}
-		
-		.image-lightbox-close {
-			position: absolute;
-			top: 20px;
-			right: 30px;
-			color: white;
-			font-size: 40px;
-			font-weight: bold;
-			cursor: pointer;
-			z-index: 10001;
-		}
-		
-		.image-lightbox-close:hover {
-			color: #F4D03F;
-		}
-	</style>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css" />
+	<link rel="stylesheet" href="css/site.css" />
 
 </head>
 
-<body class="stretched">
+<body>
 
-	<!-- Document Wrapper
-	============================================= -->
-	<div id="wrapper" class="clearfix">
+	<div class="page-curtain" aria-hidden="true"><span>3A <em>Durian</em></span></div>
 
-		<!-- Header
-		============================================= -->
-		<header id="header" class="border-bottom-0" data-sticky-shrink="false">
-			<div id="header-wrap">
-				<div class="container">
-					<div class="header-row">
+	<header class="site-header" id="header">
+		<div class="container header-inner">
+			<a href="/" class="brand" aria-label="3A Durian home">
+					<span class="brand-name">3A <em>Durian</em></span>
+					<span class="brand-sub">(M) Sdn. Bhd.</span>
+				</a>
 
-					<!-- Logo -->
-					<div id="logo" style="color: #1B5E20; font-weight: 600; font-size: 1.5rem;"><a href="https://3adurian.com/" style="color: #1B5E20; text-decoration: none;">3A Durian(M)Sdn.Bhd</a></div><!-- #logo end -->
+			<nav class="nav" aria-label="Primary">
+					<a href="/" class="nav-link" data-translate="nav.home">Home</a>
+					<a href="/products" class="nav-link is-current" data-translate="nav.products">Products</a>
+					<a href="/about" class="nav-link" data-translate="nav.about">About Us</a>
+					<a href="/contact" class="nav-link" data-translate="nav.contact">Contact Us</a>
+			</nav>
 
-						<div class="header-misc">
-							<div class="language-switcher">
-								<button class="language-button" onclick="toggleLanguageDropdown()">
-									<span id="current-language">🇬🇧 EN</span>
-									<i class="icon-angle-down"></i>
-								</button>
-								<div class="language-dropdown">
-									<div class="language-option active" onclick="changeLanguage('en')">
-										🇬🇧 English
-									</div>
-									<div class="language-option" onclick="changeLanguage('ms')">
-										🇲🇾 Bahasa Malaysia
-									</div>
-									<div class="language-option" onclick="changeLanguage('zh')">
-										🇨🇳 中文
-									</div>
-								</div>
-							</div>
-						</div>
+			<div class="header-actions">
+				<div class="language-switcher">
+					<button class="language-button" onclick="toggleLanguageDropdown()" aria-label="Change language">
+						<i class="fa-solid fa-globe"></i>
+						<span id="current-language">EN</span>
+						<i class="fa-solid fa-chevron-down"></i>
+					</button>
+					<div class="language-dropdown">
+						<div class="language-option active" onclick="changeLanguage('en')">English</div>
+						<div class="language-option" onclick="changeLanguage('ms')">Bahasa Malaysia</div>
+						<div class="language-option" onclick="changeLanguage('zh')">中文</div>
+					</div>
+				</div>
+				<button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+					<span></span><span></span>
+				</button>
+			</div>
+		</div>
+	</header>
 
-						<div id="primary-menu-trigger">
-							<svg class="svg-trigger" viewBox="0 0 100 100"><path d="m 30,33 h 40 c 3.722839,0 7.5,3.126468 7.5,8.578427 0,5.451959 -2.727029,8.421573 -7.5,8.421573 h -20"></path><path d="m 30,50 h 40"></path><path d="m 70,67 h -40 c 0,0 -7.5,-0.802118 -7.5,-8.365747 0,-7.563629 7.5,-8.634253 7.5,-8.634253 h 20"></path></svg>
-						</div>
+	<div class="mobile-menu" id="mobile-menu">
+		<nav aria-label="Mobile">
+			<a href="/" data-translate="nav.home">Home</a>
+			<a href="/products" class="is-current" data-translate="nav.products">Products</a>
+			<a href="/about" data-translate="nav.about">About Us</a>
+			<a href="/contact" data-translate="nav.contact">Contact Us</a>
+		</nav>
+		<div class="mobile-menu-foot">
+			<a href="https://wa.me/60136666272" target="_blank" rel="noopener">WhatsApp +6013 666 6272</a>
+			<a href="mailto:3adurian2025@gmail.com">3adurian2025@gmail.com</a>
+		</div>
+	</div>
 
-						<!-- Primary Navigation
-						============================================= -->
-						<nav class="primary-menu">
+	<main>
 
-							<ul class="menu-container">
-								<li class="menu-item"><a class="menu-link" href="https://3adurian.com/"><div data-translate="nav.home">Home</div></a></li>
-								<li class="menu-item current"><a class="menu-link" href="/products"><div data-translate="nav.products">Products</div></a></li>
-								<li class="menu-item"><a class="menu-link" href="/about"><div data-translate="nav.about">About Us</div></a></li>
-								<li class="menu-item"><a class="menu-link" href="/contact"><div data-translate="nav.contact">Contact Us</div></a></li>
-							</ul>
+		<section class="page-hero intro">
+			<span class="bloom bloom-a"></span>
+			<span class="bloom bloom-b"></span>
+			<div class="container">
+				<nav class="breadcrumb intro-fade" style="--d:.9s" aria-label="Breadcrumb">
+					<a href="/" data-translate="ui.home">Home</a><span>/</span><span data-translate="nav.products">Products</span>
+				</nav>
+				<h1 class="h1"><span class="mask"><span style="--d:1s" data-translate="products.title">Products</span></span></h1>
+				<p class="lead intro-fade" style="--d:1.25s" data-translate="products.video.description">Experience the finest tropical fruit fusion desserts, crafted with premium ingredients and traditional Malaysian flavors.</p>
+			</div>
+		</section>
 
-						</nav><!-- #primary-menu end -->
-
+		<!-- Intro -->
+		<section class="section section-paper">
+			<div class="container intro-grid">
+				<div class="media-frame" data-reveal="scale">
+					<video autoplay loop muted playsinline preload="metadata">
+						<source src="videos/3adurian-2.mp4" type="video/mp4">
+					</video>
+				</div>
+				<div class="intro-copy">
+					<span class="eyebrow" data-reveal data-translate="ui.origin">Handcrafted in Malaysia</span>
+					<p class="lead" data-reveal style="margin-top:24px" data-translate="products.video.description2">From rich Musang King creations to fragrant pandan coconut and fragrant cempedak, each dessert is handcrafted to highlight the natural taste of tropical Malaysia.</p>
+					<div class="feature-grid">
+						<div class="feature" data-reveal><i class="fa-solid fa-seedling"></i><span data-translate="products.features.title1">Without Preservative</span></div>
+						<div class="feature" data-reveal><i class="fa-solid fa-palette"></i><span data-translate="products.features.title2">No Artificial Colouring</span></div>
+						<div class="feature" data-reveal><i class="fa-solid fa-cow"></i><span data-translate="products.features.title3">Lactose Free</span></div>
+						<div class="feature" data-reveal><i class="fa-solid fa-wheat-awn"></i><span data-translate="products.features.title4">Gluten Free</span></div>
 					</div>
 				</div>
 			</div>
-			<div class="header-wrap-clone"></div>
-		</header><!-- #header end -->
+		</section>
 
-		<!-- Content
-		============================================= -->
-		<section id="content">
-			<div class="content-wrap pt-0 pb-0">
-
-				<section id="page-title" class="page-title-center d-flex align-items-center vh-30" style="background-image: linear-gradient(135deg, #F4D03F 0%, #F1C40F 50%, #7CB342 100%), url('images/products-banner.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center center;">
-					<div class="container clearfix">
-						<h1 class="display-4 ls0 nott text-white" data-translate="products.title">Products</h1>
+		<!-- Taste Profile -->
+		<section class="section">
+			<div class="container">
+				<div class="section-head">
+					<div>
+						<span class="eyebrow" data-reveal data-translate="ui.signature">Signature Collection</span>
+						<h2 class="h2" data-reveal data-translate="products.taste.title">Taste Profile</h2>
 					</div>
-				</section>
-
-				<div class="clear"></div>
-
-				<div id="products" class="section mt-0 pt-md-5 pt-4 mb-0">
-					<div class="container clearfix">
-						<!-- Intro Video + Text -->
-						<div class="row mb-5 align-items-center">
-							<div class="col-md-4 mb-4 d-flex justify-content-center">
-								<div style="max-width: 480px; width: 70%; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.15);">
-									<video controls autoplay loop muted style="width: 100%; height: auto; display: block;">
-										<source src="videos/3adurian-2.mp4" type="video/mp4">
-										Your browser does not support the video tag.
-									</video>
-								</div>
+				</div>
+				<nav class="category-tabs" data-reveal aria-label="Product categories">
+					<a href="#cream-cheese" class="category-tab"><span data-translate="products.cat.creamcheese">Cream Cheese</span></a>
+					<a href="#tiramisu" class="category-tab"><span data-translate="products.cat.tiramisu">Tiramisu</span></a>
+					<a href="#pizza" class="category-tab"><span data-translate="products.cat.pizza">Pizza</span></a>
+					<a href="#mochi" class="category-tab"><span data-translate="products.cat.mochi">Mochi</span></a>
+				</nav>
+				<div class="category" id="cream-cheese">
+					<div class="category-head" data-reveal>
+						<h3 class="h3"><span class="category-num">01</span><span data-translate="products.cat.creamcheese">Cream Cheese</span></h3>
+						<span class="category-count">04 <span data-translate="ui.items">items</span></span>
+					</div>
+					<div class="product-grid">
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-durian" data-lightbox>
+								<img src="images/products/cream-cheese/durian.jpg" alt="Durian Cream Cheese" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
 							</div>
-							<div class="col-md-8 mb-4">
-								<p class="lead mb-3" style="font-size: 1.2rem; color: #333;" data-translate="products.video.description">
-									Experience the finest tropical fruit fusion desserts, crafted with premium ingredients and traditional Malaysian flavors.
-								</p>
-								<p style="color: #666;" data-translate="products.video.description2">
-									From rich Musang King creations to fragrant pandan coconut and fragrant cempedak, each dessert is handcrafted to highlight the natural taste of tropical Malaysia.
-								</p>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.durian.item1">Durian Cream Cheese</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 15.80</strong></li>
+									<li><span>200g</span><strong>RM 18.80</strong></li>
+								</ul>
+							</div>
+						</article>
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-durian" data-lightbox>
+								<img src="images/products/cream-cheese/musang-king.jpg" alt="Musang King Cream Cheese" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.durian.item3">Musang King Cream Cheese</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 18.80</strong></li>
+									<li><span>200g</span><strong>RM 21.80</strong></li>
+								</ul>
+							</div>
+						</article>
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-pandan" data-lightbox>
+								<img src="images/products/cream-cheese/pandan-coconut.jpg" alt="Pandan Coconut Cream Cheese" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.pandan.item1">Pandan Coconut Cream Cheese</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 15.80</strong></li>
+									<li><span>200g</span><strong>RM 18.80</strong></li>
+								</ul>
+							</div>
+						</article>
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-cempedak" data-lightbox>
+								<img src="images/products/cream-cheese/cempedak.jpg" alt="Cempedak Cream Cheese" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.cempedak.item1">Cempedak Cream Cheese</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 14.80</strong></li>
+									<li><span>200g</span><strong>RM 17.80</strong></li>
+								</ul>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="category" id="tiramisu">
+					<div class="category-head" data-reveal>
+						<h3 class="h3"><span class="category-num">02</span><span data-translate="products.cat.tiramisu">Tiramisu</span></h3>
+						<span class="category-count">04 <span data-translate="ui.items">items</span></span>
+					</div>
+					<div class="product-grid">
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-durian" data-lightbox>
+								<img src="images/products/tiramisu/durian.jpg" alt="Durian Tiramisu" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.durian.item2">Durian Tiramisu</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 16.80</strong></li>
+									<li><span>200g</span><strong>RM 19.80</strong></li>
+								</ul>
+							</div>
+						</article>
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-durian" data-lightbox>
+								<img src="images/products/tiramisu/musang-king.jpg" alt="Musang King Tiramisu" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.durian.item4">Musang King Tiramisu</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 18.80</strong></li>
+									<li><span>200g</span><strong>RM 21.80</strong></li>
+								</ul>
+							</div>
+						</article>
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-pandan" data-lightbox>
+								<img src="images/products/tiramisu/pandan-coconut.jpg" alt="Pandan Coconut Tiramisu" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.pandan.item2">Pandan Coconut Tiramisu</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 16.80</strong></li>
+									<li><span>200g</span><strong>RM 19.80</strong></li>
+								</ul>
+							</div>
+						</article>
+						<article class="product-card" data-reveal data-caption-root>
+							<div class="product-media tint-cempedak" data-lightbox>
+								<img src="images/products/tiramisu/cempedak.jpg" alt="Cempedak Tiramisu" loading="lazy">
+								<span class="zoom-hint"><i class="fa-solid fa-expand"></i></span>
+							</div>
+							<div class="product-info">
+								<h3 class="product-name" data-caption data-translate="products.cempedak.item2">Cempedak Tiramisu</h3>
+								<ul class="price-list">
+									<li><span>120g</span><strong>RM 15.80</strong></li>
+									<li><span>200g</span><strong>RM 18.80</strong></li>
+								</ul>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="category" id="pizza">
+					<div class="category-head" data-reveal>
+						<h3 class="h3"><span class="category-num">03</span><span data-translate="products.cat.pizza">Pizza</span></h3>
+						<span class="category-count"><span data-translate="ui.comingSoon">Coming soon</span></span>
+					</div>
+					<div class="product-grid">
+						<div class="coming-soon" data-reveal>
+							<i class="fa-regular fa-clock"></i>
+							<div>
+								<strong data-translate="ui.comingSoon">Coming soon</strong>
+								<p data-translate="ui.comingSoon.desc">New creations are on the way — stay tuned.</p>
 							</div>
 						</div>
-
-						<!-- Features -->
-						<div class="row mb-5">
-							<div class="col-md-3 col-sm-6 mb-4 stagger-item">
-								<div class="text-center feature-item">
-									<i class="icon-check-circle" style="font-size: 3rem; color: #7CB342;"></i>
-									<h4 class="mt-3" data-translate="products.features.title1">Without Preservative</h4>
-								</div>
-							</div>
-							<div class="col-md-3 col-sm-6 mb-4 stagger-item">
-								<div class="text-center feature-item">
-									<i class="icon-check-circle" style="font-size: 3rem; color: #7CB342;"></i>
-									<h4 class="mt-3" data-translate="products.features.title2">No Artificial Colouring</h4>
-								</div>
-							</div>
-							<div class="col-md-3 col-sm-6 mb-4 stagger-item">
-								<div class="text-center feature-item">
-									<i class="icon-check-circle" style="font-size: 3rem; color: #7CB342;"></i>
-									<h4 class="mt-3" data-translate="products.features.title3">Lactose Free</h4>
-								</div>
-							</div>
-							<div class="col-md-3 col-sm-6 mb-4 stagger-item">
-								<div class="text-center feature-item">
-									<i class="icon-check-circle" style="font-size: 3rem; color: #7CB342;"></i>
-									<h4 class="mt-3" data-translate="products.features.title4">Gluten Free</h4>
-								</div>
-							</div>
-						</div>
-
-						<!-- Taste Profile Section -->
-						<div class="row taste-profile-section">
-							<div class="col-12 mb-3">
-								<h2 class="text-center mb-5" style="color: #F4D03F;" data-translate="products.taste.title">Taste Profile</h2>
-							</div>
-
-							<!-- Durian Desserts -->
-							<div class="col-lg-4 col-md-6 mb-5">
-								<div class="card shadow-sm border-light h-100" style="transform: none !important;">
-									<div class="card-body text-center">
-										<div class="product-gallery mb-3">
-											<div class="row">
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-durian-cream-cheese-cake-2.jpeg" alt="Durian Cream Cheese" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #F4D03F;">
-														<strong class="product-title" data-translate="products.durian.item1">Durian Cream Cheese</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 15.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 18.80</div>
-														</div>
-													</div>
-												</div>
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-durian-tiramisu-2.jpeg" alt="Durian Tiramisu" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #F4D03F;">
-														<strong class="product-title" data-translate="products.durian.item2">Durian Tiramisu</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 16.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 19.80</div>
-														</div>
-													</div>
-												</div>
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-musang-king-durian-cream-cheese-2.jpeg" alt="Musang King Durian Cream Cheese" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #F4D03F;">
-														<strong class="product-title" data-translate="products.durian.item3">Musang King Cream Cheese</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 18.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 21.80</div>
-														</div>
-													</div>
-												</div>
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-musang-king-durian-tiramisu-2.jpeg" alt="Musang King Durian Tiramisu" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #F4D03F;">
-														<strong class="product-title" data-translate="products.durian.item4">Musang King Tiramisu</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 18.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 21.80</div>
-														</div>
-													</div>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-
-							<!-- Pandan Coconuts Desserts -->
-							<div class="col-lg-4 col-md-6 mb-5">
-								<div class="card shadow-sm border-light h-100" style="transform: none !important;">
-									<div class="card-body text-center">
-										<div class="product-gallery mb-3">
-											<div class="row">
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-pandan-coconut-cream-cheese-cake-2.jpeg" alt="Pandan Coconut Cream Cheese" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #7CB342;">
-														<strong class="product-title" data-translate="products.pandan.item1">Pandan Coconut Cream Cheese</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 15.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 18.80</div>
-														</div>
-													</div>
-												</div>
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-pandan-coconut-tiramisu-2.jpeg" alt="Pandan Coconut Tiramisu" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #7CB342;">
-														<strong class="product-title" data-translate="products.pandan.item2">Pandan Coconut Tiramisu</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 16.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 19.80</div>
-														</div>
-													</div>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-
-							<!-- Cempedak Desserts -->
-							<div class="col-lg-4 col-md-6 mb-5">
-								<div class="card shadow-sm border-light h-100" style="transform: none !important;">
-									<div class="card-body text-center">
-										<div class="product-gallery mb-3">
-											<div class="row">
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-cempedak-cream-cheese-cake-2.jpeg" alt="Cempedak Cream Cheese" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #FFB343;">
-														<strong class="product-title" data-translate="products.cempedak.item1">Cempedak Cream Cheese</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 14.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 17.80</div>
-														</div>
-													</div>
-												</div>
-												<div class="col-6 mb-3">
-													<img src="images/products/3adurian-cempedak-tiramisu-2.jpeg" alt="Cempedak Tiramisu" class="product-thumb" style="width: 100%; border-radius: 8px; cursor: pointer;" onclick="openLightbox(this.src, this.alt)">
-													<div class="mt-2" style="font-size: 0.87rem; color: #FFB343;">
-														<strong class="product-title" data-translate="products.cempedak.item2">Cempedak Tiramisu</strong>
-														<div class="product-price" style="margin-top: 2px; font-size: 0.8rem; color: #555;">
-															<div><span style="font-weight: 600;">120g</span> &mdash; RM 15.80</div>
-															<div><span style="font-weight: 600;">200g</span> &mdash; RM 18.80</div>
-														</div>
-													</div>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
+					</div>
+				</div>
+				<div class="category" id="mochi">
+					<div class="category-head" data-reveal>
+						<h3 class="h3"><span class="category-num">04</span><span data-translate="products.cat.mochi">Mochi</span></h3>
+						<span class="category-count"><span data-translate="ui.comingSoon">Coming soon</span></span>
+					</div>
+					<div class="product-grid">
+						<div class="coming-soon" data-reveal>
+							<i class="fa-regular fa-clock"></i>
+							<div>
+								<strong data-translate="ui.comingSoon">Coming soon</strong>
+								<p data-translate="ui.comingSoon.desc">New creations are on the way — stay tuned.</p>
 							</div>
 						</div>
 					</div>
 				</div>
 			</div>
-		</section><!-- #content end -->
+		</section>
 
-		<!-- Footer
-		============================================= -->
-		<footer id="footer" class="border-0">
-
-			<!-- Copyrights
-			============================================= -->
-			<div id="copyrights" class="bg-transparent dark pt-0">
-
-				<div class="line mt-0"></div>
-
-				<div class="container clearfix">
-
-					<div class="row justify-content-center">
-						<div class="col-12 col-lg-8 text-center">
-							<p class="mb-2 text-white" data-translate="footer.rights">© 2026 3Adurian. All Rights Reserved.</p>
-							<p class="mb-2 text-white">
-								<span data-translate="footer.website">Website</span>:
-								<a href="https://3adurian.com" target="_blank" style="color: yellow;">3adurian.com</a>
-								|
-								<span data-translate="footer.email">Email</span>:
-								<a href="mailto:3adurian2025@gmail.com" style="color: yellow;">3adurian2025@gmail.com</a>
-								|
-								<span>Facebook</span>:
-								<a href="https://www.facebook.com/profile.php?id=61580287135165" target="_blank" style="color: yellow;">
-									<i class="fab fa-facebook-f"></i> 3A Durian
-								</a>
-							</p>
-						</div>
+		<section class="section section-tight">
+			<div class="container">
+				<div class="cta-panel" data-reveal="scale">
+					<span class="eyebrow" data-translate="ui.origin">Handcrafted in Malaysia</span>
+					<h2 class="h2" data-translate="cta.title">Explore Our Creations</h2>
+					<p class="lead" data-translate="cta.description">Ready to experience the finest tropical fusion desserts Malaysia has to offer?</p>
+					<div class="cta-actions">
+						<a href="https://wa.me/60136666272" target="_blank" rel="noopener" class="btn btn-light btn-whatsapp">
+							<i class="fa-brands fa-whatsapp"></i>
+							<span data-translate="cta.button">Contact Us on WhatsApp</span>
+						</a>
+						<a href="/products" class="btn btn-ghost">
+							<span data-translate="ui.viewAll">View all products</span>
+							<span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
+						</a>
 					</div>
-
 				</div>
+			</div>
+		</section>
+	</main>
 
-			</div><!-- #copyrights end -->
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer-top" data-reveal>
+				<p class="footer-display"><span data-translate="hero.title2">Fruits Tapas</span><em>.</em></p>
+				<a href="https://wa.me/60136666272" target="_blank" rel="noopener" class="btn btn-light btn-whatsapp">
+					<i class="fa-brands fa-whatsapp"></i>
+					<span data-translate="ui.order">Order Today</span>
+				</a>
+			</div>
 
-		</footer><!-- #footer end -->
+			<div class="footer-grid">
+				<div>
+					<a href="/" class="brand" aria-label="3A Durian home">
+					<span class="brand-name">3A <em>Durian</em></span>
+					<span class="brand-sub">(M) Sdn. Bhd.</span>
+				</a>
+					<p data-translate="ui.footer.tagline">The taste of tropical Malaysia, crafted into premium fruit desserts.</p>
+				</div>
+				<div>
+					<h4 data-translate="ui.navigate">Navigate</h4>
+					<ul>
+						<li><a href="/" data-translate="nav.home">Home</a></li>
+						<li><a href="/products" data-translate="nav.products">Products</a></li>
+						<li><a href="/about" data-translate="nav.about">About Us</a></li>
+						<li><a href="/contact" data-translate="nav.contact">Contact Us</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4 data-translate="ui.getInTouch">Get in touch</h4>
+					<ul>
+						<li><a href="https://3adurian.com" target="_blank" rel="noopener">3adurian.com</a></li>
+						<li><a href="mailto:3adurian2025@gmail.com">3adurian2025@gmail.com</a></li>
+						<li><a href="tel:+60136666272">+6013 666 6272</a></li>
+						<li>Spx Bercham Hub</li>
+					</ul>
+				</div>
+				<div>
+					<h4 data-translate="ui.follow">Follow us</h4>
+					<div class="footer-social">
+						<a href="https://www.facebook.com/profile.php?id=61580287135165" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+						<a href="https://wa.me/60136666272" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+						<button type="button" data-wechat-toggle aria-label="WeChat"><i class="fa-brands fa-weixin"></i></button>
+					</div>
+				</div>
+			</div>
 
-	</div><!-- #wrapper end -->
+			<div class="footer-bottom">
+				<p data-translate="footer.rights">© 2027 3Adurian. All Rights Reserved.</p>
+				<p>3A Durian (M) Sdn. Bhd.</p>
+			</div>
+		</div>
+	</footer>
 
 	<!-- Floating Contact Bubbles -->
 	<div class="floating-contacts">
-		<a href="https://wa.me/60136666272" target="_blank" class="contact-bubble whatsapp-bubble">
-			<i class="fab fa-whatsapp"></i>
-			<div class="tooltip" data-translate="contact.whatsapp">Chat on WhatsApp</div>
+		<a href="https://wa.me/60136666272" target="_blank" rel="noopener" class="contact-bubble whatsapp-bubble" aria-label="WhatsApp">
+			<i class="fa-brands fa-whatsapp"></i>
+			<span class="tooltip" data-translate="contact.whatsapp">Chat on WhatsApp</span>
 		</a>
-		<a href="weixin://dl/chat" class="contact-bubble wechat-bubble" onclick="copyWeChatID()">
-			<i class="fab fa-weixin"></i>
-			<div class="tooltip" data-translate="contact.wechat">WeChat: 3adurian2025</div>
-		</a>
+		<button type="button" class="contact-bubble wechat-bubble" data-wechat-toggle aria-label="WeChat" aria-expanded="false" aria-controls="wechat-panel">
+			<i class="fa-brands fa-weixin"></i>
+			<i class="fa-solid fa-xmark"></i>
+			<span class="tooltip" data-translate="contact.wechat">WeChat: 3adurian2025</span>
+		</button>
 	</div>
 
-	<!-- Go To Top
-	============================================= -->
-	<div id="gotoTop" class="icon-angle-up"></div>
-
-	<!-- JavaScripts
-	============================================= -->
-	<script src="js/jquery.js"></script>
-	<script src="js/plugins.min.js"></script>
-
-	<!-- Image Lightbox -->
-	<div class="image-lightbox" id="imageLightbox" onclick="closeLightbox()">
-		<span class="image-lightbox-close" onclick="event.stopPropagation(); closeLightbox()">&times;</span>
-		<img id="lightboxImage" src="" alt="">
+	<!-- WeChat panel: QR + ID -->
+	<div class="wechat-panel" id="wechat-panel" role="dialog" aria-modal="false" aria-labelledby="wechat-panel-title" aria-hidden="true">
+		<div class="wechat-head">
+			<span class="wechat-icon"><i class="fa-brands fa-weixin"></i></span>
+			<div>
+				<strong id="wechat-panel-title" data-translate="wechat.title">WeChat</strong>
+				<p data-translate="wechat.scan">Scan the QR code in WeChat, or copy our ID and search for it.</p>
+			</div>
+			<button type="button" class="wechat-close" data-wechat-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+		</div>
+		<div class="wechat-qr">
+							<img src="images/brand/wechat-qr.png" alt="3A Durian WeChat QR code" data-wechat-qr>
+							<div class="qr-fallback"><i class="fa-solid fa-qrcode"></i><span data-translate="wechat.qrPending">QR code coming soon</span></div>
+						</div>
+		<div class="wechat-id">
+			<div>
+				<span class="label" data-translate="wechat.id">WeChat ID</span>
+				<strong>3adurian2025</strong>
+			</div>
+			<button type="button" class="copy-btn" data-copy-wechat>
+							<i class="fa-regular fa-copy"></i><i class="fa-solid fa-check"></i>
+							<span class="copy-label" data-translate="wechat.copy">Copy</span><span class="copied-label" data-translate="wechat.copied">Copied</span>
+						</button>
+		</div>
+		<a href="weixin://dl/chat" class="wechat-open"><i class="fa-brands fa-weixin"></i><span data-translate="wechat.open">Open WeChat</span></a>
 	</div>
 
-	<!-- Footer Scripts
-	============================================= -->
-	<script src="js/functions.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
 	<script src="js/language.js"></script>
-	<script src="js/interactive.js"></script>
-	
-	<script>
-		function openLightbox(imageSrc, imageAlt) {
-			const lightbox = document.getElementById('imageLightbox');
-			const lightboxImage = document.getElementById('lightboxImage');
-			lightboxImage.src = imageSrc;
-			lightboxImage.alt = imageAlt;
-			lightbox.classList.add('active');
-			document.body.style.overflow = 'hidden';
-		}
-		
-		function closeLightbox() {
-			const lightbox = document.getElementById('imageLightbox');
-			lightbox.classList.remove('active');
-			document.body.style.overflow = '';
-		}
-		
-		// Close lightbox on ESC key
-		document.addEventListener('keydown', function(e) {
-			if (e.key === 'Escape') {
-				closeLightbox();
-			}
-		});
-	</script>
+	<script src="js/site.js"></script>
 
 </body>
+
 </html>

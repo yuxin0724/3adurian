@@ -29,7 +29,7 @@ const translations = {
 		'cta.description': 'Ready to experience the finest tropical fusion desserts Malaysia has to offer?',
 		'cta.button': 'Contact Us on WhatsApp',
 		'cta.button.mobile': 'Contact Us',
-		'footer.rights': '© 2026 3Adurian. All Rights Reserved.',
+		'footer.rights': '© 2027 3Adurian. All Rights Reserved.',
 		'contact.whatsapp': 'Chat on WhatsApp',
 		'contact.wechat': 'WeChat: 3adurian2025',
 		// Products page
@@ -81,7 +81,46 @@ const translations = {
 		'about.gallery.item1': 'Durian Cream Cheese',
 		'about.gallery.item2': 'Durian Tiramisu',
 		'about.gallery.item3': 'Pandan Coconut Cream Cheese',
-		'about.gallery.item4': 'Cempedak Cream Cheese'
+		'about.gallery.item4': 'Cempedak Cream Cheese',
+		'ui.explore': 'Explore Products',
+		'ui.viewAll': 'View all products',
+		'ui.signature': 'Signature Collection',
+		'ui.signature.title': 'Three tropical fruits, one premium dessert house.',
+		'ui.process': 'Our Process',
+		'ui.origin': 'Handcrafted in Malaysia',
+		'ui.philosophy': 'Our Philosophy',
+		'ui.fruits': 'The Fruits',
+		'ui.fruits.title': 'The heart of every dessert',
+		'ui.gallery': 'Gallery',
+		'ui.scroll': 'Scroll',
+		'ui.navigate': 'Navigate',
+		'ui.getInTouch': 'Get in touch',
+		'ui.follow': 'Follow us',
+		'ui.footer.tagline': 'The taste of tropical Malaysia, crafted into premium fruit desserts.',
+		'ui.order': 'Order Today',
+		'ui.email': 'Send an Email',
+		'ui.items': 'items',
+		'ui.from': 'from',
+		'ui.findUs': 'Find us',
+		'ui.home': 'Home',
+		'products.cat.creamcheese': 'Cream Cheese',
+		'products.cat.tiramisu': 'Tiramisu',
+		'products.cat.pizza': 'Pizza',
+		'products.cat.mochi': 'Mochi',
+		'ui.comingSoon': 'Coming soon',
+		'ui.comingSoon.desc': 'New creations are on the way — stay tuned.',
+		'ui.drag': 'Drag to explore',
+		'ui.drag.short': 'Drag',
+		'wechat.title': 'WeChat',
+		'wechat.cardTitle': 'Chat with us on WeChat',
+		'wechat.scan': 'Scan the QR code in WeChat, or copy our ID and search for it.',
+		'wechat.id': 'WeChat ID',
+		'wechat.copy': 'Copy',
+		'wechat.copied': 'Copied',
+		'wechat.open': 'Open WeChat',
+		'wechat.qrPending': 'QR code coming soon',
+		'wechat.showQr': 'Show QR',
+		'ui.messageUs': 'Message us'
 	},
 	
 	ms: {
@@ -111,7 +150,7 @@ const translations = {
 		'cta.description': 'Bersedia untuk mengalami pencuci mulut fusion tropika terbaik yang Malaysia tawarkan?',
 		'cta.button': 'Hubungi Kami di WhatsApp',
 		'cta.button.mobile': 'Hubungi Kami',
-		'footer.rights': '© 2026 3Adurian. Hak Cipta Terpelihara.',
+		'footer.rights': '© 2027 3Adurian. Hak Cipta Terpelihara.',
 		'contact.whatsapp': 'Sembang di WhatsApp',
 		'contact.wechat': 'WeChat: 3adurian2025',
 		// Products page
@@ -163,7 +202,46 @@ const translations = {
 		'about.gallery.item1': 'Krim Keju Durian',
 		'about.gallery.item2': 'Tiramisu Durian',
 		'about.gallery.item3': 'Krim Keju Pandan Kelapa',
-		'about.gallery.item4': 'Krim Keju Cempedak'
+		'about.gallery.item4': 'Krim Keju Cempedak',
+		'ui.explore': 'Terokai Produk',
+		'ui.viewAll': 'Lihat semua produk',
+		'ui.signature': 'Koleksi Istimewa',
+		'ui.signature.title': 'Tiga buah tropika, satu rumah pencuci mulut premium.',
+		'ui.process': 'Proses Kami',
+		'ui.origin': 'Buatan tangan di Malaysia',
+		'ui.philosophy': 'Falsafah Kami',
+		'ui.fruits': 'Buah-buahan',
+		'ui.fruits.title': 'Nadi setiap pencuci mulut',
+		'ui.gallery': 'Galeri',
+		'ui.scroll': 'Tatal',
+		'ui.navigate': 'Navigasi',
+		'ui.getInTouch': 'Hubungi kami',
+		'ui.follow': 'Ikuti kami',
+		'ui.footer.tagline': 'Rasa tropika Malaysia, dihasilkan menjadi pencuci mulut buah premium.',
+		'ui.order': 'Pesan Hari Ini',
+		'ui.email': 'Hantar E-mel',
+		'ui.items': 'item',
+		'ui.from': 'dari',
+		'ui.findUs': 'Cari kami',
+		'ui.home': 'Laman Utama',
+		'products.cat.creamcheese': 'Krim Keju',
+		'products.cat.tiramisu': 'Tiramisu',
+		'products.cat.pizza': 'Piza',
+		'products.cat.mochi': 'Mochi',
+		'ui.comingSoon': 'Akan datang',
+		'ui.comingSoon.desc': 'Ciptaan baharu sedang dalam perjalanan — nantikan.',
+		'ui.drag': 'Seret untuk meneroka',
+		'ui.drag.short': 'Seret',
+		'wechat.title': 'WeChat',
+		'wechat.cardTitle': 'Berbual dengan kami di WeChat',
+		'wechat.scan': 'Imbas kod QR dalam WeChat, atau salin ID kami dan cari.',
+		'wechat.id': 'ID WeChat',
+		'wechat.copy': 'Salin',
+		'wechat.copied': 'Disalin',
+		'wechat.open': 'Buka WeChat',
+		'wechat.qrPending': 'Kod QR akan datang',
+		'wechat.showQr': 'Papar QR',
+		'ui.messageUs': 'Hantar mesej'
 	},
 	
 	zh: {
@@ -193,7 +271,7 @@ const translations = {
 		'cta.description': '准备好体验马来西亚最优质的热带融合甜品了吗？',
 		'cta.button': '在WhatsApp联系我们',
 		'cta.button.mobile': '联系我们',
-		'footer.rights': '© 2026 3Adurian. 保留所有权利。',
+		'footer.rights': '© 2027 3Adurian. 保留所有权利。',
 		'contact.whatsapp': '在WhatsApp聊天',
 		'contact.wechat': '微信: 3adurian2025',
 		// Products page
@@ -245,7 +323,46 @@ const translations = {
 		'about.gallery.item1': '榴莲奶油芝士',
 		'about.gallery.item2': '榴莲提拉米苏',
 		'about.gallery.item3': '班兰椰子奶油芝士',
-		'about.gallery.item4': '尖不辣奶油芝士'
+		'about.gallery.item4': '尖不辣奶油芝士',
+		'ui.explore': '探索产品',
+		'ui.viewAll': '查看全部产品',
+		'ui.signature': '招牌系列',
+		'ui.signature.title': '三种热带水果，一家优质甜品坊。',
+		'ui.process': '我们的流程',
+		'ui.origin': '马来西亚手工制作',
+		'ui.philosophy': '我们的理念',
+		'ui.fruits': '水果',
+		'ui.fruits.title': '每一款甜品的灵魂',
+		'ui.gallery': '图库',
+		'ui.scroll': '向下滚动',
+		'ui.navigate': '导航',
+		'ui.getInTouch': '联系方式',
+		'ui.follow': '关注我们',
+		'ui.footer.tagline': '马来西亚热带风味，匠心打造优质水果甜品。',
+		'ui.order': '立即订购',
+		'ui.email': '发送邮件',
+		'ui.items': '款',
+		'ui.from': '起',
+		'ui.findUs': '找到我们',
+		'ui.home': '首页',
+		'products.cat.creamcheese': '奶油芝士',
+		'products.cat.tiramisu': '提拉米苏',
+		'products.cat.pizza': '披萨',
+		'products.cat.mochi': '麻糬',
+		'ui.comingSoon': '即将推出',
+		'ui.comingSoon.desc': '新品即将上市，敬请期待。',
+		'ui.drag': '拖动浏览',
+		'ui.drag.short': '拖动',
+		'wechat.title': '微信',
+		'wechat.cardTitle': '在微信上与我们聊天',
+		'wechat.scan': '在微信中扫描二维码，或复制微信号进行搜索。',
+		'wechat.id': '微信号',
+		'wechat.copy': '复制',
+		'wechat.copied': '已复制',
+		'wechat.open': '打开微信',
+		'wechat.qrPending': '二维码即将上线',
+		'wechat.showQr': '显示二维码',
+		'ui.messageUs': '给我们发消息'
 	}
 };
 
@@ -269,9 +386,9 @@ function changeLanguage(lang) {
 	
 	// Update current language display
 	const langDisplay = {
-		'en': '🇬🇧 EN',
-		'ms': '🇲🇾 MS',
-		'zh': '🇨🇳 中文'
+		'en': 'EN',
+		'ms': 'MS',
+		'zh': '中文'
 	};
 	const currentLangElement = document.getElementById('current-language');
 	if (currentLangElement) {
@@ -319,30 +436,33 @@ function translatePage(lang) {
 
 function copyWeChatID() {
 	const wechatID = '3adurian2025';
-	if (navigator.clipboard) {
-		navigator.clipboard.writeText(wechatID).then(function() {
-			const messages = {
-				'en': 'WeChat ID "' + wechatID + '" copied to clipboard!',
-				'ms': 'ID WeChat "' + wechatID + '" telah disalin!',
-				'zh': '微信号 "' + wechatID + '" 已复制到剪贴板！'
-			};
-			alert(messages[currentLanguage] || messages['en']);
-		});
-	} else {
-		// Fallback for older browsers
+	const messages = {
+		'en': 'WeChat ID "' + wechatID + '" copied',
+		'ms': 'ID WeChat "' + wechatID + '" telah disalin',
+		'zh': '微信号 "' + wechatID + '" 已复制'
+	};
+
+	function fallbackCopy() {
 		const textArea = document.createElement('textarea');
 		textArea.value = wechatID;
+		textArea.setAttribute('readonly', '');
+		textArea.style.position = 'fixed';
+		textArea.style.opacity = '0';
 		document.body.appendChild(textArea);
 		textArea.select();
 		document.execCommand('copy');
 		document.body.removeChild(textArea);
-		const messages = {
-			'en': 'WeChat ID "' + wechatID + '" copied to clipboard!',
-			'ms': 'ID WeChat "' + wechatID + '" telah disalin!',
-			'zh': '微信号 "' + wechatID + '" 已复制到剪贴板！'
-		};
-		alert(messages[currentLanguage] || messages['en']);
 	}
+
+	const copied = navigator.clipboard
+		? navigator.clipboard.writeText(wechatID).catch(fallbackCopy)
+		: Promise.resolve(fallbackCopy());
+
+	return copied.then(function() {
+		if (typeof window.showToast === 'function') {
+			window.showToast(messages[currentLanguage] || messages['en']);
+		}
+	});
 }
 
 // Add CSS to prevent flicker of translatable content
@@ -358,9 +478,9 @@ function initializeLanguage() {
 	document.head.removeChild(antiFlickerStyle);
 	
 	const langDisplay = {
-		'en': '🇬🇧 EN',
-		'ms': '🇲🇾 MS',
-		'zh': '🇨🇳 中文'
+		'en': 'EN',
+		'ms': 'MS',
+		'zh': '中文'
 	};
 	const currentLangElement = document.getElementById('current-language');
 	if (currentLangElement) {
